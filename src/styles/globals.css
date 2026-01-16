@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* El Agente 2 agrega estilos base y utilidades de diseño */
+@layer base {
+    body {
+        @apply bg-background text-primary antialiased;
+    }
+}
+
+@layer components {
+    .product-card {
+        @apply bg-surface rounded-2xl shadow-soft-md transition-all duration-300 hover:shadow-soft-xl hover:-translate-y-1 overflow-hidden;
+    }
+
+    .product-card:hover {
+        @apply shadow-2xl scale-[1.02];
+    }
+
+    .btn-primary {
+        @apply bg-primary text-white px-6 py-3 rounded-xl font-semibold transition-colors hover:bg-secondary;
+    }
+
+    .btn-accent {
+        @apply bg-accent text-white px-4 py-2 rounded-lg text-sm font-medium transition-transform active:scale-95;
+    }
+
+    .catalog-grid {
+        @apply grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 px-4 py-8;
+    }
+}
